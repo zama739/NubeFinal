@@ -1,6 +1,6 @@
-streamlit
+streamlit>=1.40
 pandas
-scikit-learn
+scikit-learn>=1.5
 joblib
 groq
 plotly
